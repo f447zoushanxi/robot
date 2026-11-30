@@ -48,6 +48,7 @@ ros2 topic pub /voice/raw_text std_msgs/msg/String "{data: '请给我递水'}" -
 | [TESTPLAN.md](TESTPLAN.md) | Test strategy and how to run tests |
 | [INTEGRATION_TESTS.md](INTEGRATION_TESTS.md) | Beginner-friendly guide for the new CI integration tests |
 | [BEGINNER_GUIDE.md](BEGINNER_GUIDE.md) | Step-by-step guide for newcomers |
+| [SYSTEM_OPTIMIZATION_LOG.md](SYSTEM_OPTIMIZATION_LOG.md) | 未执行任务、实施顺序、验收标准与迭代构建记录 |
 | [assets/README.md](assets/README.md) | Screenshot placeholder and rendering instructions |
 
 ---
